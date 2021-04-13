@@ -1,4 +1,8 @@
-Welcome to the Home_Automation wiki!
+## Architecture:
+![Landscape Architecture](https://github.com/Antori91/Home_Automation/blob/master/High%20Availability%20Domoticz%20Cluster/Landscape%20Architecture.GIF)
+![Landscape Mqtt-Architecture](https://github.com/Antori91/Home_Automation/blob/master/High%20Availability%20Domoticz%20Cluster/Landscape%20Architecture-Mqtt%20Bridge.GIF)
+![Alarm Architecture](https://github.com/Antori91/Home_Automation/blob/master/Alarm%20Server/Alarm%20channel%20architecture.GIF)
+
 ## Forum topics about:
   - https://www.domoticz.com/forum/viewtopic.php?f=38&t=17032
   
