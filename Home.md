@@ -1,4 +1,4 @@
-## Architecture:
+## Overall Architecture
 ![Landscape Architecture](https://github.com/Antori91/Home_Automation/blob/master/High%20Availability%20Domoticz%20Cluster/Landscape%20Architecture.GIF)
 
 
@@ -6,7 +6,7 @@
 ![Landscape Mqtt-Architecture](https://github.com/Antori91/Home_Automation/blob/master/High%20Availability%20Domoticz%20Cluster/Landscape%20Architecture-Mqtt%20Bridge.GIF)
 
 
-## Alarm architecture: how Dahua VTH and Domoticz SecPanel work together to arm/disarm the alarm
+## How Dahua VTH and Domoticz SecPanel work together to arm/disarm the alarm
 ![Alarm Architecture](https://github.com/Antori91/Home_Automation/blob/master/Alarm%20Server/Alarm%20channel%20architecture.GIF)
 
 ## Forum topics about:
