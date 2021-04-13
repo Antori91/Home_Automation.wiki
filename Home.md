@@ -19,7 +19,7 @@
   - https://www.domoticz.com/forum/viewtopic.php?f=38&t=22436
 
 
-## The cookbook:
+## The cookbook to install the full features stack:
   - For full configuration, setup three servers. Synology (or Raspberry#0): main Domoticz server, Raspberry#1: backup Domoticz server and Raspberry#2: dedicated Alarm server. Lite configuration can include for example only the main server (neither cluster feature nor alarm server). Mandatory software:
      - MQTT for the two Domoticz servers. For Raspbian Jessie or Buster:
      ```
