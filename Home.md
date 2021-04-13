@@ -9,6 +9,11 @@
 ## How Dahua VTH and Domoticz SecPanel work together to arm/disarm the alarm
 ![Alarm Architecture](https://github.com/Antori91/Home_Automation/blob/master/Alarm%20Server/Alarm%20channel%20architecture.GIF)
 
+## DIY sensors wiring
+
+Temperature/Humidity
+![Temp Sensor](https://github.com/Antori91/Home_Automation/blob/master/Wiring%20-%20Hardware/1%24.DIY%20Temperature%20Sensor%20-%20WIRING%20-%20(ESP8266%20and%20DHT22).GIF)
+
 
 ## The cookbook to install the full features stack:
   - Three servers. Synology (or Raspberry#0): main Domoticz server, Raspberry#1: backup Domoticz server and Raspberry#2: dedicated Alarm server. 
