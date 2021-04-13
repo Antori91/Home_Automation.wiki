@@ -11,8 +11,11 @@
 
 ## DIY sensors wiring
 
-Temperature/Humidity
+Temperature/Humidity sensor
 ![Temp Sensor](https://github.com/Antori91/Home_Automation/blob/master/Wiring%20-%20Hardware/1%24.DIY%20Temperature%20Sensor%20-%20WIRING%20-%20(ESP8266%20and%20DHT22).GIF)
+
+Current sensor
+![Current Sensor](https://github.com/Antori91/Home_Automation/blob/master/Wiring%20-%20Hardware/2%24.DIY%20Heater%20manager%20-%20WIRING%20-%20(ACS712%20cable%20to%20ESP8266).GIF)
 
 
 ## The cookbook to install the full features stack:
