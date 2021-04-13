@@ -9,18 +9,10 @@
 ## How Dahua VTH and Domoticz SecPanel work together to arm/disarm the alarm
 ![Alarm Architecture](https://github.com/Antori91/Home_Automation/blob/master/Alarm%20Server/Alarm%20channel%20architecture.GIF)
 
-## Forum topics about:
-  - https://www.domoticz.com/forum/viewtopic.php?f=38&t=17032
-  
-  - https://www.domoticz.com/forum/viewtopic.php?f=38&t=24088
-
-  - https://www.domoticz.com/forum/viewtopic.php?f=38&t=21608
-
-  - https://www.domoticz.com/forum/viewtopic.php?f=38&t=22436
-
 
 ## The cookbook to install the full features stack:
-  - For full configuration, setup three servers. Synology (or Raspberry#0): main Domoticz server, Raspberry#1: backup Domoticz server and Raspberry#2: dedicated Alarm server. Lite configuration can include for example only the main server (neither cluster feature nor alarm server). Mandatory software:
+  - Three servers. Synology (or Raspberry#0): main Domoticz server, Raspberry#1: backup Domoticz server and Raspberry#2: dedicated Alarm server. 
+    Software:
      - MQTT for the two Domoticz servers. For Raspbian Jessie or Buster:
      ```
          - wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
@@ -162,3 +154,11 @@
      ``` 
   - Time to use Domoticz...Enter in the main and backup Domoticz instances the heating zone schedules. To start or stop a heating zone at a given hour, you have to enter in Timers of Heating Schedule/Start or Heating Schedule/Stop devices the command ON on Time for the level corresponding to the heating zone. In the backup server, I've entered schedules to send every hour a start to all heating zones.           
 
+## Forum topics:
+  - https://www.domoticz.com/forum/viewtopic.php?f=38&t=17032
+  
+  - https://www.domoticz.com/forum/viewtopic.php?f=38&t=24088
+
+  - https://www.domoticz.com/forum/viewtopic.php?f=38&t=21608
+
+  - https://www.domoticz.com/forum/viewtopic.php?f=38&t=22436
