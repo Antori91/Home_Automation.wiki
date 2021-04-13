@@ -14,8 +14,10 @@
 DHT22 Temperature/Humidity sensor
 ![Temp Sensor](https://github.com/Antori91/Home_Automation/blob/master/Wiring%20-%20Hardware/1%24.DIY%20Temperature%20Sensor%20-%20WIRING%20-%20(ESP8266%20and%20DHT22).GIF)
 
+
 ACS712 Current sensor
 ![Current Sensor](https://github.com/Antori91/Home_Automation/blob/master/Wiring%20-%20Hardware/2%24.DIY%20Heater%20manager%20-%20WIRING%20-%20(ACS712%20cable%20to%20ESP8266).GIF)
+
 
 MQ-2 smoke sensor
 ![Smoke Sensor](https://github.com/Antori91/Home_Automation/blob/master/Wiring%20-%20Hardware/6%24.DIY%20Smoke%20Detector%20-%20WIRING%20-%20(ESP8266%20and%20MQ2).GIF)
