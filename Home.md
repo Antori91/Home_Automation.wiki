@@ -75,9 +75,8 @@ MQ-2 smoke sensor
          - sudo apt install nginx
          - systemctl status nginx 
      ```    
-  - Install motionEye in the dedicated Alarm server. On Raspbian Jessie: https://github.com/ccrisan/motioneye/wiki/Install-On-Raspbian
-     ```
-     ```
+  - Install motionEye in the dedicated Alarm server: https://github.com/ccrisan/motioneye/wiki/Install-On-Raspbian
+
   - Install Domoticz in the main server:
      - Hardware: 
      ```
