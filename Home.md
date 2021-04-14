@@ -26,7 +26,7 @@ MQ-2 smoke sensor
 ## The cookbook to install the full features stack:
   - Three servers. Synology (or Raspberry#0): main Domoticz server, Raspberry#1: backup Domoticz server and Raspberry#2: dedicated Alarm server. 
     Software:
-     - MQTT for the two Domoticz servers. For Raspbian Jessie or Buster:
+     - MQTT for the three Domoticz servers. To install on Raspbian Jessie or Buster:
      ```
          - wget http://repo.mosquitto.org/debian/mosquitto-repo.gpg.key
          - sudo apt-key add mosquitto-repo.gpg.key
